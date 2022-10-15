@@ -1,0 +1,2 @@
+-Se realizó la Especificación de Requerimientos mediante la documentación IEEE830
+-Se creo el  Project estilo Kanban e issues.
