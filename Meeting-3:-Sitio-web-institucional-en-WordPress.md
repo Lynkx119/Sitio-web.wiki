@@ -1,0 +1,3 @@
+Se llevó a cabo la realización de un sitio web institucional de práctica para el futuro Sprint 2 presentando "quienes somos" y nuestro proyecto integrador...
+
+https://stardeventerprise.business.blog/
