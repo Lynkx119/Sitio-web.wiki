@@ -1,4 +1,6 @@
-Quienes Somos?
+Realización del texto quienes somos para la página institucional
+
+¿Quienes Somos?
 
 Somos la empresa de aprendizaje líder en el mundo y creamos experiencias de aprendizaje digitales vibrantes y enriquecedoras diseñadas para un impacto en la vida real.
 
