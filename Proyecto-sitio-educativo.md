@@ -1,0 +1,1 @@
+Nuestra plataforma promete una formación 100% remota que permite al docente contar con un espacio virtual,  en donde sea capaz de publicar todos los materiales de su curso, realizar conferencias, incluir foros, wikis, recibir tareas del estudiante, desarrollar tests, promover debates, chats y obtener estadísticas de evaluación.
